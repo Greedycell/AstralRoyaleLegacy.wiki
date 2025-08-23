@@ -25,3 +25,4 @@ Once you search it then you need to change it to your IP but it needs to be the 
 Now, save the file and then delete the file named "ClashRoyale.bak".
 Finally, compress the Payload file and name it to anything you want but the extension needs to have the .zip renamed to .ipa. (for e.g. examplecr.ipa)
 Now, you can sideload it to your iOS device with [Sideloadly](https://sideloadly.io/) or even better if you have a jailbroken device then you probably already know what you're doing to sideload.
+---
