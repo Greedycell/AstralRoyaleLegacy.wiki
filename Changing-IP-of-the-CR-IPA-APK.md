@@ -15,7 +15,7 @@ Now, you can finally install the APK to your Android device.
 iOS:
 -
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
--
+
 Extract it by naming the IPA file's extension to a .zip to be extracted.
 Once you do that open the Payload and then open the ClashRoyale.app folder.
 Find the file that is exactly named: ClashRoyale.
