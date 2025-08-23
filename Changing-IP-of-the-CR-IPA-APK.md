@@ -2,7 +2,7 @@
 
 Android:
 -
-You need to download [APK Easy Tool][https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip] to decompile & recompile the APK.
+You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
 
 Download the APK Easy Tool to decompile the APK.
