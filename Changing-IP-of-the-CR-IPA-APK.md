@@ -8,7 +8,7 @@ Android:
 -
 You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
-You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) to patch the client.
+You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
 Download the APK Easy Tool to decompile the APK.
 Once you install HXD, open that app, import your libg.so from your APK's arm folder, click CTRL + F then type "game.clashroyaleapp.com".
@@ -21,7 +21,7 @@ Now, you can finally install the APK to your Android device.
 iOS:
 -
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
-You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) to patch the client.
+You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
 Extract it by naming the IPA file's extension to a .zip to be extracted.
 Once you do that open the Payload and then open the ClashRoyale.app folder.
