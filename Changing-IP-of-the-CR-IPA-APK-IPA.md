@@ -6,7 +6,7 @@ DO NOT USE FREE HOSTING PROVIDERS BECAUSE THEY WILL NOT WORK FOR THIS PLUS THEY 
 
 Android:
 -
-You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
+You need to download [APK Tool GUI](https://github.com/AndnixSH/APKToolGUI/releases/latest) to decompile & recompile the APK.
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
 You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
