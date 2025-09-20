@@ -6,11 +6,11 @@ DO NOT USE FREE HOSTING PROVIDERS BECAUSE THEY WILL NOT WORK FOR THIS PLUS THEY 
 
 Android:
 -
-You need to download [APK Tool GUI](https://github.com/AndnixSH/APKToolGUI/releases/latest) to decompile & recompile the APK.
+You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
 You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
-Download the APK Tool GUI to decompile the APK.
+Download the APK Easy Tool to decompile the APK.
 Once you install HXD, open that app, import your libg.so from your APK's arm folder, click CTRL + F then type "game.clashroyaleapp.com".
 Once you search it then you need to change it to your IP but it needs to be the same characters or less. If it is less then clear it with null bytes.
 Replace the old client_global.csv file with the new one that is linked here and replace the old one that is in apk/assets/csv_client.
