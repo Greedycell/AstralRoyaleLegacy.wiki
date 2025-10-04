@@ -6,8 +6,9 @@ DO NOT USE FREE HOSTING PROVIDERS BECAUSE THEY WILL NOT WORK FOR THIS PLUS THEY 
 
 Android:
 -
+Client: https://github.com/astralsc/AstralRoyale/releases/download/Clients/astralroyale_1.9.2.apk
 You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
-You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
+You need Notepad or any other editing software to change the IP from libgg.config.so.
 You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
 Download the APK Easy Tool to decompile the APK.
@@ -21,6 +22,7 @@ Now, you can finally install the APK to your Android device.
 
 iOS:
 -
+Client: https://github.com/astralsc/AstralRoyale/releases/download/Clients/astralroyale_1.9.0.ipa
 You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to change the IP.
 You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client.
 
