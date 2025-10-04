@@ -2,6 +2,8 @@
 
 The client checks the checksum when setting troops, but since we can't recalculate this we have to disable this function.
 
+You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) to patch battles.
+
 ---
 
 # What do I need to patch?
