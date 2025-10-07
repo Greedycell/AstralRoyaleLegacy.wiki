@@ -17,6 +17,7 @@ You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) t
     After that, delete the "x86" folder and keep the "armeabi-v7a" folder.
     You are done! Good luck in the battles!
 
+
 # 1.9.2
     For the following steps you need the apk with version 1.9.2.
 
