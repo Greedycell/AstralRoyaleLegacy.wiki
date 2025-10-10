@@ -1,4 +1,4 @@
-# Why do I need to patch the client for battles?
+# Why do I need to patch the client for battles? (Don't use this wiki page if you're using the official AstralRoyale IPA/APK.)
 
 The client checks the checksum when setting troops, but since we can't recalculate this we have to disable this function.
 
