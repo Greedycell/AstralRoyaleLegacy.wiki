@@ -27,7 +27,6 @@ Open that file into HXD.
 Click CTRL + F and search for "game.clashroyaleapp.com"
 Once you search it then you need to change it to your IP but it needs to be the same characters or less. If it is less then clear it with null bytes.
 Now, save the file and then delete the file named "ClashRoyale.bak".
-Replace the old client_global.csv file with the new one that is linked here and replace the old one that is in ipa/res/csv_client (Skip this if you are using the official AstralRoyale IPA).
 Finally, compress the Payload file and name it to anything you want but the extension needs to have the .zip renamed to .ipa. (for e.g. examplecr.ipa)
 Now, you can sideload it to your iOS device with [Sideloadly](https://sideloadly.io/) or even better if you have a jailbroken device then you probably already know what you're doing to sideload.
 ---
