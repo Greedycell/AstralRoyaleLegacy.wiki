@@ -1,5 +1,3 @@
-# (NOTE: THE IPA & APKS ARE IN THIS REPOSITORY'S RELEASES TAB)
-
 Android:
 -
 Client: https://github.com/astralsc/AstralRoyale/releases/Clients/
