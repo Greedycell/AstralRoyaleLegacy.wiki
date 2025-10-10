@@ -8,9 +8,6 @@ Android:
 -
 Client: https://github.com/astralsc/AstralRoyale/releases/Clients/
 You need to download [APK Easy Tool](https://github.com/mkcs121/APK-Easy-Tool/releases/download/v1.60/APK.Easy.Tool.v1.60.Portable.zip) to decompile & recompile the APK.
-You need Notepad or any other editing software to change the IP from libgg.config.so.
-You need to download the patched [client_globals.csv](https://github.com/fdz6/AstralRoyale/releases/download/client_globals.csv/client_globals.csv) file to patch the client (Skip this if you use the official AstralRoyale APK).
-
 Download the APK Easy Tool to decompile the APK.
 Use Notepad or any editing software, open your libgg.config.so from your APK's arm folder, click CTRL + F then type "game.clashroyaleapp.com".
 Recompile back to an APK.
