@@ -1,9 +1,5 @@
 # (NOTE: THE IPA & APKS ARE IN THIS REPOSITORY'S RELEASES TAB)
 
-If you're hosting locally, use No-IP to make your own dns to connect for this CR private server.
-If you're hosting through a VPS, get a domain and importantly use Cloudflare for DDOS protection against hackers and use the domain for this CR private server.
-DO NOT USE FREE HOSTING PROVIDERS BECAUSE THEY WILL NOT WORK FOR THIS PLUS THEY DON'T ALLOW PORT FORWARDING.
-
 Android:
 -
 Client: https://github.com/astralsc/AstralRoyale/releases/Clients/
