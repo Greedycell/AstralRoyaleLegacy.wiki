@@ -18,12 +18,7 @@ You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) t
     You are done! Good luck in the battles!
 
 # 1.9.0 (iOS)
-    For the following steps you need the apk with version 1.9.0.
-
-    Open the "Clash Royale" file from "Clash Royale.app" in the "Payload" folder in any hex editor. (I used HxD)
-        At the offset "1000215D4" we patch "80" -> "81"
-        at 100021A50: "1F 01 14" -> "1F 01 08"
-    You are done! Good luck in the battles!
+    Method not known.
 
 # 1.9.1
     For the following steps you need the apk with version 1.9.1.
