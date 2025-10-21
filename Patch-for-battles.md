@@ -45,6 +45,3 @@ You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) t
 
 # 1.9.3
     Method not known.
-
-# 2.0.0
-    Method not known.
