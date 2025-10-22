@@ -18,7 +18,7 @@ Extract it by naming the IPA file's extension to a .zip to be extracted.
 Once you do that open the Payload and then open the ClashRoyale.app folder.
 Find the file that is exactly named: ClashRoyale.
 Open that file into HXD.
-Click CTRL + F and search for "game.clashroyaleapp.com"
+Click CTRL + F and search for the 2 "game.clashroyaleapp.com"
 Once you search it then you need to change it to your IP but it needs to be the same characters or less. If it is less then clear it with null bytes.
 Now, save the file and then delete the file named "ClashRoyale.bak".
 Finally, compress the Payload file and name it to anything you want but the extension needs to have the .zip renamed to .ipa. (for e.g. examplecr.ipa)
