@@ -40,8 +40,10 @@ You need to download [HXD](https://mh-nexus.de/en/downloads.php?product=HxD20) t
     Open the "libg.so" file from "armeabi-v7a" in the "lib" folder in any hex editor. (I used HxD)
         At the offset "001C27F0" we patch "D0" -> "D1"
         at 001C2B40: "90" -> "92"
-    After that, delete the "x86" folder and keep the "armeabi-v7a" folder.
-    You are done! Good luck in the battles!
+    Open the "libg.so" file from "x86" in the "lib" folder in any hex editor. (I used HxD)
+        At 0027C140: "74" -> "EB"
+        at 0027C660: "14" -> "C0"
+        at 002908C0: "75" -> "EB"
 
 ## 1.9.3
     For the following steps you need the apk with version 1.9.3.
